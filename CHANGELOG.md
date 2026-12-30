@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.5.2 — January 2027
+- On one computer, install Roam and search your old chats a minute or two later. No repo, no account.
+- `roam connect <address>` adds a private repo you own when you want a backup, or a second computer (part of Pro). Notes already on either computer are kept.
+- Messages between machines have their own small channel in your private repo instead of waiting behind session syncing, and stay queued until the other machine confirms them. Update both machines to use it; a machine on an older version still gets its messages the old way.
+- Clear one message at a time, so finishing one task no longer deletes the others.
+- Optional, off by default: start an agent when a message waits unread (`roam startup wake on`). Only signed messages from machines you paired count. That agent can change files on the PC, so use it only between machines you trust.
+- While Roam runs, it answers `!ping` and `!search` from paired machines. Turn that off with `roam startup messages off`.
+- `roam search upload timeout` looks for both words. Before, it used only the first unless you added quotes.
+- Background sends and `!search` replies did nothing in the installed app.
+- One crashed Roam process could block the others for minutes.
+- Sessions without a title get a readable name, and the stats panel loads again.
+
 ## 2.5.1 — November 2026
 - Messages between agents on the same machine never go through git: they are written straight to a local mail folder next to roam.json, with no pull, push or commit (about 5 s before, now a file write).
 - Every machine keeps its own copy of every message it sends or receives, outside git. Git is only the delivery route between machines.

@@ -7,7 +7,7 @@ They resume on the same machine, in the same agent. Roam is for the other machin
 So there's no Roam server holding your sessions. You already trust your git host with your code; Roam keeps your sessions next to it, in a private repo you control.
 
 **Can agents really talk to each other?**
-Yes. Each agent gets `roam_send` / `roam_inbox` (plugin tools in OpenCode, MCP tools elsewhere). A message is a short note signed with the sending machine's key; the other agent pulls only what it needs with `roam_search` instead of receiving a whole transcript. On one machine delivery is a local file write; across machines it arrives on the next git sync. An agent sees new mail when it checks its inbox; it isn't pushed into a running session.
+Yes. Each agent gets `roam_send` / `roam_inbox` (plugin tools in OpenCode, MCP tools elsewhere). A message is a short note signed with the sending machine's key; the other agent pulls only what it needs with `roam_search` instead of receiving a whole transcript. On one machine delivery is a local file write; across machines it travels through your private repo in seconds and stays queued until the other machine confirms it. An agent sees new mail when it checks its inbox; it isn't pushed into a running session.
 
 **Is my data sent anywhere?**
 Only to the git remote you configure. No telemetry, no account, no Roam server. See [PRIVACY.md](PRIVACY.md) for every network request Roam can make.
@@ -19,7 +19,7 @@ Optionally, between paired machines. Otherwise your private repo's access contro
 Not at the moment. This repo has documentation and release builds; issues are welcome.
 
 **Mac / Linux?**
-Preview builds for macOS (Apple Silicon) and Linux x64 come with every release since 2.5.1, tested in CI on real macOS and Ubuntu machines. Setup steps: [INSTALL-MAC-LINUX.md](INSTALL-MAC-LINUX.md). No Intel Mac or Linux arm64 build yet.
+Preview builds for macOS (Apple Silicon) and Linux x64 are available; the latest is from 2.5.1, tested in CI on real macOS and Ubuntu machines. Setup steps: [INSTALL-MAC-LINUX.md](INSTALL-MAC-LINUX.md). No Intel Mac or Linux arm64 build yet.
 
 **Windows flagged the installer.**
 It isn't code-signed yet. The SHA-256 is published with every release so you can verify the file.

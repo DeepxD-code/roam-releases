@@ -11,7 +11,7 @@ Builds: **macOS Apple Silicon (arm64)** and **Linux x64**. No Intel Mac or Linux
 
 ## 1. Download and check
 
-From the [latest release](https://github.com/DeepxD-code/roam-releases/releases/latest), download
+From the [2.5.1 release](https://github.com/DeepxD-code/roam-releases/releases/tag/v2.5.1), download
 `roam-<version>-macos-arm64.tar.gz` or `roam-<version>-linux-x64.tar.gz`, plus `SHA256SUMS.txt`.
 
 ```bash
